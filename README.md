@@ -4,6 +4,7 @@
 
 **遊ぶ：** https://kami2news.github.io/gelande/
 
+- これは**無料の体験版**です（3 シーズン目の冬まで）。続きは PC 版（Steam）・スマホ版（アプリ）で、セーブを引き継いで遊べます（メニュー「セーブの書き出し・読み込み」）。
 - セーブはブラウザ内に保存されます。
 - 意見・ふぐあい報告は [Issues](https://github.com/kami2news/gelande/issues) へ。
 
